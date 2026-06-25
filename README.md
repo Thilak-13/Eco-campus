@@ -185,3 +185,4 @@ ecocampus-ai/
 ---
 
 *Built with ❤️ for sustainability · 1M1B × IBM SkillsBuild × AICTE*
+
