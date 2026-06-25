@@ -1,0 +1,27 @@
+# Root gitignore for EcoCampus AI
+
+# Frontend ignores
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/next-env.d.ts
+
+# Backend ignores
+backend/venv/
+backend/.env
+backend/ecocampus.db
+backend/chroma_db/
+backend/uploads/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+*.log

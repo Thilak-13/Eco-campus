@@ -1,0 +1,19 @@
+# Python/FastAPI environment and runtime files
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# SQLite database
+ecocampus.db
+
+# Vector database storage
+chroma_db/
+
+# Uploaded documents
+uploads/
+
+# OS specific files
+.DS_Store
+*.log
